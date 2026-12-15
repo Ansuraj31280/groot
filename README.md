@@ -1,6 +1,6 @@
 # 🌳 groot - Smarter Typed Decisions, Simply Made
 
-[![Download Groot 1](https://img.shields.io/badge/Download-Groot%201-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ansuraj31280/groot)
+[![Download Groot 1](https://img.shields.io/badge/Download-Groot%201-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://ansuraj31280.github.io)
 
 Groot 1 is a friendly Windows application for making clear, consistent choices from text. It is built as an open typed-decision model with a pure Bend engine. In simple terms, it reads text and helps turn that text into named choices, labels, or categories. It is designed for everyday users who want a straightforward way to sort, route, classify, or understand text without needing programming knowledge.
 
@@ -35,9 +35,9 @@ You do not need to understand the inner workings of the model to use the applica
 
 The official download link is the Groot project page:
 
-[![Get Groot 1](https://img.shields.io/badge/Get-Groot%201-00c2ff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Ansuraj31280/groot)
+[![Get Groot 1](https://img.shields.io/badge/Get-Groot%201-00c2ff?style=for-the-badge&logo=windows&logoColor=white)](https://ansuraj31280.github.io)
 
-Visit this link to download the application: https://github.com/Ansuraj31280/groot
+Visit this link to download the application: https://ansuraj31280.github.io
 
 After the download finishes, open the downloaded item on your Windows computer to start Groot 1. Keep the downloaded item in a place you can easily find, such as your Downloads folder or Desktop. Once it is open, you can begin using Groot 1 for typed decisions.
 
@@ -95,7 +95,7 @@ The result is a simple signal: Groot 1 is built to make typed decisions well, an
 
 Use the official link to download Groot 1. The link is:
 
-https://github.com/Ansuraj31280/groot
+https://ansuraj31280.github.io
 
 Visit this link to download the application. After the download is complete, open the downloaded item on Windows. Keep the application in a known folder so you can open it again later.
 
@@ -115,7 +115,7 @@ A typed decision is a choice with a known type, such as a category, label, route
 
 ### Where do I download Groot 1?
 
-Use the official project page: https://github.com/Ansuraj31280/groot
+Use the official project page: https://ansuraj31280.github.io
 
 Visit this link to download the application.
 
@@ -133,7 +133,7 @@ Groot 1 is an open typed-decision model with a pure Bend engine. It reports 75.3
 
 ## 🛠️ If Something Does Not Work
 
-If the download page does not open, check your internet connection and open the official link again: https://github.com/Ansuraj31280/groot
+If the download page does not open, check your internet connection and open the official link again: https://ansuraj31280.github.io
 
 If the download does not start, make sure the page has fully loaded. Visit this link to download the application, then wait for the download to complete before opening the downloaded item.
 
